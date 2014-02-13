@@ -25,7 +25,7 @@ To install the packages, enter this code in R:
 
 #### RUNNING THE APP ####
 
-NOTE: THE SHINY APPS RELY ON YOUR COMPUTER'S DEFAULT WEB BROWSER, AND MOST VERSIONS OF INTERNET EXPLORER ARE NOT SUPPORTED. IF INTERNET EXPLORER IS YOUR DEFAULT BROWSER YOU MUST CHANGE THIS IN YOUR COMPUTER'S SETTINGS FIRST. SET THE DEFAULT WEB BROWSER TO FIREFOX, CHROME, or SAFARI.
+**NOTE**: The Shiny apps rely on your computer's default web browser, and most versions of Internet Explorer are not supported. **IF INTERNET EXPLORER IS YOUR DEFAULT BROWSER YOU MUST CHANGE THIS IN YOUR COMPUTER'S SETTINGS FIRST**. Set the default browser to Chrome, Firefox, or Safari.
 
 
 You will need to load the package “shiny” before running the app. Do so by entering this code in R:
@@ -36,7 +36,7 @@ Next, change the command below to reflect the filepath to the folder for the per
 
 > runApp(“filepath/to/folder”)
 
-
+**NOTE**: In Windows machines the file path must be changed to contain double backslashes (“\\”) rather than single backslashes (“\”), e.g. runApp("C:\\Users\\akq\\Lascar_shiny_app")
 
 #### ENTERING INFORMATION INTO THE WEB BROWSER ####
 
@@ -52,3 +52,10 @@ Follow the instructions on the screen to enter the required information, and las
 To run the app again, either:
 1) Refresh the webpage, or
 2) Return to R and hit the “escape” key to exit the app. Run the “runApp” command again.
+
+
+#### TROUBLESHOOTING ####
+If the program does not work as expected, here are a few tips:
+* make sure you load the shiny package before running the "runApp" command
+* double-check the file path (checking for double backslashes on Windows machines)
+* check that you are using the most updated versions of R and all the packages. 
