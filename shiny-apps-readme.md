@@ -2,7 +2,7 @@
 
 The MicroPEM and Lascar Processing apps are built with the package “shiny” for R. To run them, you will need:
 
-1) The folder for the MicroPEM or Lascar Processing app (containing “server.R” and “ui.R” files), saved to your computer
+1) A folder for the MicroPEM app (containing the “server.R” and “ui.R” files for the MicroPEM app), saved to your computer; and another folder for the Lascar app (containing the “server.R” and “ui.R” files for the Lascar app)
 
 2) A working installation of R
 
@@ -22,13 +22,17 @@ To install the packages, enter this code in R:
 
 
 
+
 #### RUNNING THE APP ####
+
+NOTE: THE SHINY APPS RELY ON YOUR COMPUTER'S DEFAULT WEB BROWSER, AND MOST VERSIONS OF INTERNET EXPLORER ARE NOT SUPPORTED. IF INTERNET EXPLORER IS YOUR DEFAULT BROWSER YOU MUST CHANGE THIS IN YOUR COMPUTER'S SETTINGS FIRST. SET THE DEFAULT WEB BROWSER TO FIREFOX, CHROME, or SAFARI.
+
 
 You will need to load the package “shiny” before running the app. Do so by entering this code in R:
 
 > library(shiny)
 
-Next, change the command below to reflect the filepath to the folder on your computer, then run the command below in R to launch the app in your default internet browser:
+Next, change the command below to reflect the filepath to the folder for the pertinent MicroPEM or Lascar app) on your computer, then run the command below in R to launch the app in your default internet browser:
 
 > runApp(“filepath/to/folder”)
 
